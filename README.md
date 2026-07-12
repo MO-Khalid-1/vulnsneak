@@ -178,7 +178,13 @@ vulnsneak_api/
 ├── .env.example      # Environment variable template
 └── .gitignore
 ```
-
+ 
+## Full Project Repository
+ 
+This repository contains the AI pipeline only. The complete VulnSneak project (frontend, backend, AI service) is maintained by the team at:
+ 
+**[github.com/VulnSneak-Team/VulnSneak-AI](https://github.com/VulnSneak-Team/VulnSneak-AI)**
+ 
 ---
 
 ## Author
